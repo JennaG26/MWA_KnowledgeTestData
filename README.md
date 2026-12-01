@@ -8,7 +8,7 @@ How to use	Work through the Roadmap sheet in order. Each step has a matching she
 Roadmap	The next steps, with owner, status and target date for each.
 Domains	Draft hierarchy: Domain > Topic > Subtopic. The domains and topics listed are illustrative examples to validate with stakeholders, not confirmed structure.
 Metadata Fields	Every field each knowledge item carries, whether it is required, allowed values and how the AI agent will use it.
-Tag Vocabulary	Controlled tag lists (facets) with synonyms and definitions. Only approved tags should be used on items.
+Tag Vocabulary:Controlled tag lists (facets) with synonyms and definitions. Only approved tags should be used on items.
 Relationships	Typed links between items (part of, depends on, supersedes, and so on) that make the knowledge base interrelational.
 Templates	Section-by-section outline for each knowledge item type. Start with Process/SOP, FAQ and Glossary Term.
 Knowledge Register	The pilot inventory: one row per knowledge item, using the metadata fields. The first three rows are samples to show how it is filled in; replace or delete them.
